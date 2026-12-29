@@ -1,0 +1,71 @@
+{
+  "subject": "slug",
+  "author": "tuzuminami",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration_seconds": 15.0,
+    "frames": 360,
+    "files": {
+      "alpha_webm": "videos/slug-nobg-alpha.webm",
+      "black_mp4": "videos/slug-nobg-black.mp4",
+      "mask_mp4": "videos/slug-nobg-mask.mp4",
+      "preview_png": "videos/slug-nobg-preview.png"
+    },
+    "alpha": "straight in the WebM. The black MP4 is premultiplied by alpha.",
+    "color": "BT.709 primaries and matrix, sRGB transfer, limited range"
+  },
+  "coordinates": {
+    "handedness": "right-handed",
+    "up": "+Y",
+    "forward_of_slug": "+X (to the right in the picture)",
+    "towards_camera": "mostly +Z",
+    "unit": "mm",
+    "ground_plane": "y = 0 (not drawn)",
+    "origin": "on the ground, in the middle of the way that the body sweeps"
+  },
+  "slug_size_mm": {
+    "body_length": 62.0,
+    "body_width_max": 11.7,
+    "body_height_max": 8.5,
+    "lowest_point_y": -0.35,
+    "eye_tentacle_length": 10.2,
+    "note": "Real size. Width and height change by a few percent with the crawl."
+  },
+  "camera": {
+    "type": "pinhole, static, no depth of field",
+    "position_mm": [74.591, 51.127, 147.390],
+    "target_mm": [7.500, 10.000, -3.300],
+    "up": [0, 1, 0],
+    "vertical_fov_deg": 21.000,
+    "horizontal_fov_deg": 36.473,
+    "azimuth_from_plus_z_towards_plus_x_deg": 24.0,
+    "elevation_deg": 14.0,
+    "distance_mm": 170.0
+  },
+  "lights": {
+    "note": "Unit vectors from the slug towards the light.",
+    "key_direction": [-0.531, 0.785, 0.318],
+    "rim_direction": [0.381, 0.522, -0.763],
+    "ambient": "pale overcast sky above, dim warm ground below"
+  },
+  "track": [
+    { "frame": 0, "head_mm": [11.982, 2.000, -0.913], "tail_mm": [-49.564, 0.500, 4.289], "head_px": [1014, 691], "tail_px": [105, 622] },
+    { "frame": 24, "head_mm": [14.521, 2.000, -1.147], "tail_mm": [-47.020, 0.500, 4.473], "head_px": [1056, 696], "tail_px": [134, 627] },
+    { "frame": 48, "head_mm": [17.068, 2.000, -1.264], "tail_mm": [-44.473, 0.500, 4.585], "head_px": [1099, 700], "tail_px": [165, 632] },
+    { "frame": 72, "head_mm": [19.617, 2.000, -1.261], "tail_mm": [-41.925, 0.500, 4.636], "head_px": [1140, 706], "tail_px": [197, 636] },
+    { "frame": 96, "head_mm": [22.164, 2.000, -1.138], "tail_mm": [-39.374, 0.500, 4.638], "head_px": [1182, 712], "tail_px": [230, 641] },
+    { "frame": 120, "head_mm": [24.704, 2.000, -0.911], "tail_mm": [-36.824, 0.500, 4.610], "head_px": [1224, 718], "tail_px": [263, 645] },
+    { "frame": 144, "head_mm": [27.243, 2.000, -0.595], "tail_mm": [-34.266, 0.500, 4.562], "head_px": [1265, 726], "tail_px": [297, 650] },
+    { "frame": 168, "head_mm": [29.778, 2.000, -0.211], "tail_mm": [-31.703, 0.500, 4.505], "head_px": [1307, 733], "tail_px": [332, 654] },
+    { "frame": 192, "head_mm": [32.316, 2.000, 0.215], "tail_mm": [-29.130, 0.500, 4.443], "head_px": [1349, 741], "tail_px": [367, 659] },
+    { "frame": 216, "head_mm": [34.842, 2.000, 0.658], "tail_mm": [-26.566, 0.500, 4.375], "head_px": [1392, 749], "tail_px": [402, 663] },
+    { "frame": 240, "head_mm": [37.365, 2.000, 1.096], "tail_mm": [-24.006, 0.500, 4.298], "head_px": [1435, 758], "tail_px": [438, 668] },
+    { "frame": 264, "head_mm": [39.891, 2.000, 1.512], "tail_mm": [-21.449, 0.500, 4.201], "head_px": [1480, 766], "tail_px": [475, 672] },
+    { "frame": 288, "head_mm": [42.420, 2.000, 1.895], "tail_mm": [-18.893, 0.500, 4.071], "head_px": [1525, 774], "tail_px": [512, 676] },
+    { "frame": 312, "head_mm": [44.950, 2.000, 2.238], "tail_mm": [-16.347, 0.500, 3.897], "head_px": [1572, 782], "tail_px": [549, 681] },
+    { "frame": 336, "head_mm": [47.482, 2.000, 2.541], "tail_mm": [-13.807, 0.500, 3.668], "head_px": [1619, 791], "tail_px": [588, 685] },
+    { "frame": 359, "head_mm": [49.908, 2.000, 2.797], "tail_mm": [-11.384, 0.500, 3.387], "head_px": [1665, 798], "tail_px": [625, 688] }
+  ]
+}

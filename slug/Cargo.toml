@@ -1,0 +1,21 @@
+[package]
+name = "sansukumi-slug"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "A wet crawling slug rendered alone with a transparent background"
+publish = false
+
+# Keeps this crate on its own, whatever directory the repository is cloned into.
+[workspace]
+
+[dependencies]
+png = "0.17"
+rayon = "1.12"
+symplect3d = { git = "https://github.com/tuzuminami/symplect3d", tag = "v0.3.0" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
