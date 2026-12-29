@@ -1,0 +1,21 @@
+[package]
+name = "sansukumi-snake"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "Japanese rat snake mesh-sequence loader and transparent/Clay renderer on symplect3d v0.3.0"
+publish = false
+
+# Keeps this crate standalone wherever the repository is cloned.
+[workspace]
+
+[dependencies]
+png = "0.17"
+rayon = "1.12"
+symplect3d = { git = "https://github.com/tuzuminami/symplect3d", tag = "v0.3.0" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4

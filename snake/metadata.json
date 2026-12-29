@@ -1,0 +1,81 @@
+{
+  "subject": "snake",
+  "species": "Elaphe climacophora (Japanese rat snake)",
+  "author": "akiweb8528",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration_seconds": 15.0,
+    "frames": 360,
+    "files": {
+      "alpha_webm": "videos/snake-nobg-alpha.webm",
+      "black_mp4": "videos/snake-nobg-black.mp4",
+      "mask_mp4": "videos/snake-nobg-mask.mp4",
+      "preview_png": "videos/snake-nobg-preview.png"
+    },
+    "alpha": "straight in the WebM. The black MP4 is premultiplied by alpha.",
+    "color": "BT.709 primaries and matrix, sRGB transfer, limited range"
+  },
+  "mesh_sequence": {
+    "format": "3sukumi-mesh-v1",
+    "generator": "python3 python/export_mesh.py",
+    "rust_loader": "src/mesh_seq.rs",
+    "units": "m",
+    "vertex_count": 216705,
+    "triangle_count": 302308,
+    "attributes": ["albedo_linear_rgb", "roughness", "part_id", "normals"]
+  },
+  "coordinates": {
+    "handedness": "right-handed",
+    "up": "+Y",
+    "forward_of_slug": "+X (to the right in the picture)",
+    "towards_camera": "mostly +Z",
+    "unit": "mm (metadata) / m (mesh_sequence)",
+    "ground_plane": "y = 0 (not drawn)",
+    "depth_layer": "behind the slug (z = -135 mm to -13 mm), leaving mid-left open for the frog"
+  },
+  "snake_size_mm": {
+    "total_length": 1460.0,
+    "head_length": 39.9,
+    "head_width": 22.1,
+    "head_height": 14.1,
+    "visible_crest_height_max": 32.9,
+    "note": "Real 1:1 adult Elaphe climacophora scale (6816 individual imbricate scales)."
+  },
+  "camera": {
+    "type": "pinhole, static, no depth of field",
+    "position_mm": [74.591, 51.127, 147.390],
+    "target_mm": [7.500, 10.000, -3.300],
+    "up": [0, 1, 0],
+    "vertical_fov_deg": 21.000,
+    "horizontal_fov_deg": 36.473,
+    "azimuth_from_plus_z_towards_plus_x_deg": 24.0,
+    "elevation_deg": 14.0,
+    "distance_mm": 170.0
+  },
+  "lights": {
+    "note": "Unit vectors from the scene towards the light (matching slug/metadata.json).",
+    "key_direction": [-0.531, 0.785, 0.318],
+    "rim_direction": [0.381, 0.522, -0.763],
+    "ambient": "pale overcast sky above, dim warm ground below"
+  },
+  "track": [
+    { "frame": 0, "head_mm": [-48.195, 15.085, -82.950], "head_px": [754, 228] },
+    { "frame": 24, "head_mm": [-41.274, 15.164, -93.020], "head_px": [872, 217] },
+    { "frame": 48, "head_mm": [-28.479, 15.323, -105.220], "head_px": [1052, 207] },
+    { "frame": 72, "head_mm": [-12.071, 15.114, -107.183], "head_px": [1224, 216] },
+    { "frame": 96, "head_mm": [5.035, 15.211, -98.029], "head_px": [1377, 239] },
+    { "frame": 120, "head_mm": [20.417, 15.609, -82.936], "head_px": [1510, 269] },
+    { "frame": 144, "head_mm": [28.764, 15.064, -60.229], "head_px": [1548, 327] },
+    { "frame": 168, "head_mm": [30.914, 15.390, -38.630], "head_px": [1506, 376] },
+    { "frame": 192, "head_mm": [29.074, 15.773, -23.411], "head_px": [1417, 410] },
+    { "frame": 216, "head_mm": [20.206, 17.150, -15.131], "head_px": [1235, 401] },
+    { "frame": 240, "head_mm": [14.089, 18.456, -13.518], "head_px": [1130, 376] },
+    { "frame": 264, "head_mm": [16.795, 17.862, -13.459], "head_px": [1172, 389] },
+    { "frame": 288, "head_mm": [25.804, 17.978, -15.125], "head_px": [1326, 395] },
+    { "frame": 312, "head_mm": [30.529, 18.484, -16.589], "head_px": [1412, 388] },
+    { "frame": 336, "head_mm": [28.862, 17.862, -15.744], "head_px": [1379, 399] },
+    { "frame": 359, "head_mm": [23.024, 18.041, -14.571], "head_px": [1278, 391] }
+  ]
+}
