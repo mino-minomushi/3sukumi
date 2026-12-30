@@ -4,11 +4,17 @@
 
 | 担当 | 制作者（X） | フォルダ | 状況 |
 | --- | --- | --- | --- |
-| ヘビ | [@akiweb8528](https://x.com/akiweb8528) さん | [`snake/`](snake/) | 準備中 |
+| ヘビ | [@akiweb8528](https://x.com/akiweb8528) さん | [`snake/`](snake/) | 背景なし動画と連番メッシュ出力を公開 |
 | カエル | [@ru__ru__ru__ru](https://x.com/ru__ru__ru__ru) さん | [`frog/`](frog/) | 準備中 |
 | ナメクジ | [@tuzuminami](https://x.com/tuzuminami) | [`slug/`](slug/) | 背景なし動画を公開 |
 
 *English summary is [below](#english-summary).*
+
+## 途中経過（2026-12-30）
+
+![ヘビとナメクジを重ねた途中経過の 4 コマ](collab/progress/2026-12-30-snake-slug.jpg)
+
+ヘビとナメクジの透過動画を、仮の背景に重ねた制作途中の画像です（左上から 1、5、8、約 11 秒の時点）。2 体は同じカメラと光の設定で描画しています。地面と影はまだ入っておらず、カエルはこれから加わります。
 
 ## ナメクジ（背景なし、15 秒）
 
@@ -96,5 +102,7 @@ cargo run --release -- --encode-only           # 描画済みのフレームか�
 ## English summary
 
 **3sukumi** is a collaborative 3D video playground based on the Japanese "sansukumi" (three-way deadlock) of a snake, a frog and a slug. The snake is assigned to [@akiweb8528](https://x.com/akiweb8528), the frog to [@ru__ru__ru__ru](https://x.com/ru__ru__ru__ru) and the slug to [@tuzuminami](https://x.com/tuzuminami).
+
+**Work in progress (2026-12-30):** the snake and the slug now share one camera and lighting setup, as shown in the [progress image](collab/progress/2026-12-30-snake-slug.jpg). The ground, the shadows and the frog are still to come. The snake clip and its mesh exporter are in [`snake/`](snake/).
 
 The slug is available now as a 15 s, 1920×1080, 24 fps clip with no background, in three forms: VP9 WebM with alpha, H.264 over black, and an H.264 alpha matte. The black version is premultiplied by alpha. Camera, scale and light directions are in [`slug/metadata.json`](slug/metadata.json). To reproduce, run `cargo run --release` in `slug/` (Rust 1.85 or later and FFmpeg with `libvpx-vp9` and `libx264`). Contributions are welcome through issues and pull requests.
